@@ -1,4 +1,4 @@
-# 🛍️ E-Commerce Synthetic Data + SQLite Analytics
+#  E-Commerce Synthetic Data + SQLite Analytics
 
 This project generates **synthetic e-commerce datasets**, loads them into a **SQLite database**, and runs an analytical SQL query across 5 tables:  
 `customers`, `products`, `orders`, `order_items`, and `payments`.
@@ -7,7 +7,7 @@ It is designed for Data Engineering, SQL, ETL, and Analytics practice.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 /data
 customers.csv
@@ -26,7 +26,7 @@ Copy code
 
 ---
 
-## ✅ Step 1 — Generate Synthetic CSV Files
+##  Step 1 — Generate Synthetic CSV Files
 
 Run the generator script:
 
@@ -44,7 +44,7 @@ order_items.csv
 
 payments.csv
 
-✅ Step 2 — Ingest Data Into SQLite
+ Step 2 — Ingest Data Into SQLite
 Run:
 
 sh
@@ -56,7 +56,7 @@ Copy code
 ecommerce.db
 And loads all CSV data into SQLite tables.
 
-✅ Step 3 — SQL Query Used (Core Analytics Query)
+ Step 3 — SQL Query Used (Core Analytics Query)
 This SQL query joins customers, orders, order_items, products, and payments to create a complete order-level report.
 
 sql
@@ -87,7 +87,7 @@ Saved in:
 pgsql
 Copy code
 report.sql
-✅ Step 4 — Run the SQL Query (Python)
+ Step 4 — Run the SQL Query (Python)
 To execute report.sql and display results:
 
 sh
@@ -95,7 +95,7 @@ Copy code
 python run_sql.py
 This loads the SQL query, executes it on ecommerce.db, and prints a formatted table.
 
-📤 Step 5 — Export Query Output to CSV (Optional)
+ Step 5 — Export Query Output to CSV (Optional)
 python
 Copy code
 import sqlite3
@@ -119,13 +119,13 @@ Output:
 
 Copy code
 report_output.csv
-📈 Example Output
+ Example Output
 customer_name	product_name	quantity	line_total	total_amount	payment_method
 Sneha Das	Board Game	3	13000.32	65174.20	UPI
 Aarav Verma	Backpack	5	14972.20	25098.00	Wallet
 Sameer Verma	LED Bulb	3	9320.22	38786.73	NetBanking
 
-🧰 Tech Stack
+ Tech Stack
 Python — Data generation, ingestion, reporting
 
 Pandas — CSV handling
@@ -153,3 +153,4 @@ Data
 
 
 ```
+
