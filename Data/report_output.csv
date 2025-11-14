@@ -1,0 +1,201 @@
+customer_id,customer_name,email,order_id,order_date,product_id,product_name,quantity,unit_price,line_total,total_amount,payment_method,status
+3,Sameer Verma,sameer.verma3@example.com,52,2025-11-13,13,Facial Cleanser,3,4144.69,12434.07,38786.73,NetBanking,Paid
+3,Sameer Verma,sameer.verma3@example.com,52,2025-11-13,29,LED Bulb,3,3106.74,9320.22,38786.73,NetBanking,Paid
+3,Sameer Verma,sameer.verma3@example.com,52,2025-11-13,21,Water Bottle,2,8516.22,17032.44,38786.73,NetBanking,Paid
+9,Ishaan Singh,ishaan.singh9@example.com,64,2025-10-24,4,Blender,4,2531.45,10125.8,10125.8,Wallet,Paid
+4,Aarav Verma,aarav.verma4@example.com,2,2025-10-20,4,Blender,4,2531.45,10125.8,25098.0,Wallet,Paid
+4,Aarav Verma,aarav.verma4@example.com,2,2025-10-20,26,Backpack,5,2994.44,14972.2,25098.0,Wallet,Paid
+17,Sneha Das,sneha.das17@example.com,49,2025-10-19,18,Socks Pack,1,8117.62,8117.62,65174.2,UPI,Paid
+17,Sneha Das,sneha.das17@example.com,49,2025-10-19,11,T-shirt,2,7343.94,14687.88,65174.2,UPI,Paid
+17,Sneha Das,sneha.das17@example.com,49,2025-10-19,22,Desk Lamp,3,4958.28,14874.84,65174.2,UPI,Paid
+17,Sneha Das,sneha.das17@example.com,49,2025-10-19,16,Board Game,3,4333.44,13000.32,65174.2,UPI,Paid
+17,Sneha Das,sneha.das17@example.com,49,2025-10-19,7,Cookbook,3,4831.18,14493.54,65174.2,UPI,Paid
+11,Kiran Nair,kiran.nair11@example.com,5,2025-10-16,15,Notebook,1,2063.05,2063.05,2063.05,Credit Card,Paid
+39,Kavya Reddy,kavya.reddy39@example.com,8,2025-10-11,25,Gaming Mouse,2,9278.88,18557.76,18557.76,Wallet,Paid
+12,Sneha Reddy,sneha.reddy12@example.com,7,2025-10-10,7,Cookbook,3,4831.18,14493.54,44025.0,NetBanking,Paid
+12,Sneha Reddy,sneha.reddy12@example.com,7,2025-10-10,12,Ceramic Mug,3,9843.82,29531.46,44025.0,NetBanking,Paid
+7,Rohan Joshi,rohan.joshi7@example.com,27,2025-10-08,11,T-shirt,4,7343.94,29375.76,29375.76,Wallet,Paid
+21,Sameer Singh,sameer.singh21@example.com,24,2025-10-08,7,Cookbook,2,4831.18,9662.36,10438.32,Debit Card,Paid
+21,Sameer Singh,sameer.singh21@example.com,24,2025-10-08,2,Smartphone Case,1,775.96,775.96,10438.32,Debit Card,Paid
+33,Sameer Bose,sameer.bose33@example.com,6,2025-10-04,28,Coffee Beans,4,7239.4,28957.6,75809.78,Credit Card,Paid
+33,Sameer Bose,sameer.bose33@example.com,6,2025-10-04,28,Coffee Beans,2,7239.4,14478.8,75809.78,Credit Card,Paid
+33,Sameer Bose,sameer.bose33@example.com,6,2025-10-04,13,Facial Cleanser,1,4144.69,4144.69,75809.78,Credit Card,Paid
+33,Sameer Bose,sameer.bose33@example.com,6,2025-10-04,14,Dumbbells,3,8643.39,25930.17,75809.78,Credit Card,Paid
+33,Sameer Bose,sameer.bose33@example.com,6,2025-10-04,5,Lipstick,1,2298.52,2298.52,75809.78,Credit Card,Paid
+43,Aditya Verma,aditya.verma43@example.com,39,2025-09-22,27,Travel Pillow,4,9954.14,39816.56,98570.58,UPI,Paid
+43,Aditya Verma,aditya.verma43@example.com,39,2025-09-22,26,Backpack,3,2994.44,8983.32,98570.58,UPI,Paid
+43,Aditya Verma,aditya.verma43@example.com,39,2025-09-22,27,Travel Pillow,5,9954.14,49770.7,98570.58,UPI,Paid
+8,Kavya Khan,kavya.khan8@example.com,41,2025-09-21,1,Wireless Headphones,5,269.47,1347.3500000000001,1347.35,Credit Card,Paid
+45,Vivek Reddy,vivek.reddy45@example.com,80,2025-09-20,27,Travel Pillow,3,9954.14,29862.42,76697.62,Debit Card,Paid
+45,Vivek Reddy,vivek.reddy45@example.com,80,2025-09-20,6,Yoga Mat,5,9367.04,46835.200000000004,76697.62,Debit Card,Paid
+1,Arjun Sharma,arjun.sharma1@example.com,58,2025-09-18,4,Blender,3,2531.45,7594.349999999999,12425.53,Credit Card,Paid
+1,Arjun Sharma,arjun.sharma1@example.com,58,2025-09-18,7,Cookbook,1,4831.18,4831.18,12425.53,Credit Card,Paid
+26,Rohan Patel,rohan.patel26@example.com,10,2025-09-14,3,Running Shoes,4,8623.43,34493.72,77710.67,NetBanking,Paid
+26,Rohan Patel,rohan.patel26@example.com,10,2025-09-14,14,Dumbbells,5,8643.39,43216.95,77710.67,NetBanking,Paid
+22,Vivaan Singh,vivaan.singh22@example.com,53,2025-09-09,12,Ceramic Mug,3,9843.82,29531.46,37783.66,NetBanking,Paid
+22,Vivaan Singh,vivaan.singh22@example.com,53,2025-09-09,15,Notebook,4,2063.05,8252.2,37783.66,NetBanking,Paid
+26,Rohan Patel,rohan.patel26@example.com,21,2025-09-08,5,Lipstick,4,2298.52,9194.08,37295.2,Credit Card,Paid
+26,Rohan Patel,rohan.patel26@example.com,21,2025-09-08,6,Yoga Mat,3,9367.04,28101.120000000003,37295.2,Credit Card,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,72,2025-08-27,24,Jeans,2,3912.94,7825.88,16801.72,Credit Card,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,72,2025-08-27,24,Jeans,1,3912.94,3912.94,16801.72,Credit Card,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,72,2025-08-27,4,Blender,2,2531.45,5062.9,16801.72,Credit Card,Paid
+18,Kiran Mehta,kiran.mehta18@example.com,79,2025-08-25,14,Dumbbells,5,8643.39,43216.95,46690.8,Wallet,Paid
+18,Kiran Mehta,kiran.mehta18@example.com,79,2025-08-25,19,Air Fryer,5,694.77,3473.85,46690.8,Wallet,Paid
+16,Ananya Bose,ananya.bose16@example.com,73,2025-08-23,8,Action Figure,5,8112.47,40562.35,40562.35,Debit Card,Paid
+2,Ananya Patel,ananya.patel2@example.com,75,2025-08-15,9,Bluetooth Speaker,3,1148.92,3446.76,39082.26,UPI,Paid
+2,Ananya Patel,ananya.patel2@example.com,75,2025-08-15,22,Desk Lamp,5,4958.28,24791.399999999998,39082.26,UPI,Paid
+2,Ananya Patel,ananya.patel2@example.com,75,2025-08-15,21,Water Bottle,1,8516.22,8516.22,39082.26,UPI,Paid
+2,Ananya Patel,ananya.patel2@example.com,75,2025-08-15,2,Smartphone Case,3,775.96,2327.88,39082.26,UPI,Paid
+35,Priya Kapoor,priya.kapoor35@example.com,28,2025-07-28,12,Ceramic Mug,5,9843.82,49219.1,100948.78,Debit Card,Paid
+35,Priya Kapoor,priya.kapoor35@example.com,28,2025-07-28,28,Coffee Beans,1,7239.4,7239.4,100948.78,Debit Card,Paid
+35,Priya Kapoor,priya.kapoor35@example.com,28,2025-07-28,25,Gaming Mouse,4,9278.88,37115.52,100948.78,Debit Card,Paid
+35,Priya Kapoor,priya.kapoor35@example.com,28,2025-07-28,19,Air Fryer,4,694.77,2779.08,100948.78,Debit Card,Paid
+35,Priya Kapoor,priya.kapoor35@example.com,28,2025-07-28,9,Bluetooth Speaker,4,1148.92,4595.68,100948.78,Debit Card,Paid
+44,Aditya Joshi,aditya.joshi44@example.com,9,2025-07-17,9,Bluetooth Speaker,3,1148.92,3446.76,3446.76,Wallet,Paid
+5,Aisha Sharma,aisha.sharma5@example.com,31,2025-07-12,27,Travel Pillow,3,9954.14,29862.42,39182.64,Wallet,Paid
+5,Aisha Sharma,aisha.sharma5@example.com,31,2025-07-12,29,LED Bulb,3,3106.74,9320.22,39182.64,Wallet,Paid
+37,Arjun Bose,arjun.bose37@example.com,11,2025-07-11,4,Blender,3,2531.45,7594.349999999999,51512.71,Wallet,Paid
+37,Arjun Bose,arjun.bose37@example.com,11,2025-07-11,22,Desk Lamp,2,4958.28,9916.56,51512.71,Wallet,Paid
+37,Arjun Bose,arjun.bose37@example.com,11,2025-07-11,8,Action Figure,4,8112.47,32449.88,51512.71,Wallet,Paid
+37,Arjun Bose,arjun.bose37@example.com,11,2025-07-11,2,Smartphone Case,2,775.96,1551.92,51512.71,Wallet,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,78,2025-07-10,19,Air Fryer,2,694.77,1389.54,4036.64,Debit Card,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,78,2025-07-10,17,Smartwatch,1,2647.1,2647.1,4036.64,Debit Card,Paid
+21,Sameer Singh,sameer.singh21@example.com,17,2025-07-04,2,Smartphone Case,4,775.96,3103.84,48538.72,Debit Card,Paid
+21,Sameer Singh,sameer.singh21@example.com,17,2025-07-04,6,Yoga Mat,3,9367.04,28101.120000000003,48538.72,Debit Card,Paid
+21,Sameer Singh,sameer.singh21@example.com,17,2025-07-04,16,Board Game,4,4333.44,17333.76,48538.72,Debit Card,Paid
+41,Arjun Iyer,arjun.iyer41@example.com,54,2025-07-03,5,Lipstick,5,2298.52,11492.6,50168.32,Wallet,Paid
+41,Arjun Iyer,arjun.iyer41@example.com,54,2025-07-03,19,Air Fryer,4,694.77,2779.08,50168.32,Wallet,Paid
+41,Arjun Iyer,arjun.iyer41@example.com,54,2025-07-03,8,Action Figure,4,8112.47,32449.88,50168.32,Wallet,Paid
+41,Arjun Iyer,arjun.iyer41@example.com,54,2025-07-03,9,Bluetooth Speaker,3,1148.92,3446.76,50168.32,Wallet,Paid
+41,Arjun Iyer,arjun.iyer41@example.com,47,2025-07-02,23,Sunglasses,4,4129.19,16516.76,16516.76,NetBanking,Paid
+9,Ishaan Singh,ishaan.singh9@example.com,40,2025-07-02,8,Action Figure,3,8112.47,24337.41,24337.41,Wallet,Paid
+33,Sameer Bose,sameer.bose33@example.com,29,2025-07-02,13,Facial Cleanser,2,4144.69,8289.38,50895.57,Debit Card,Paid
+33,Sameer Bose,sameer.bose33@example.com,29,2025-07-02,8,Action Figure,1,8112.47,8112.47,50895.57,Debit Card,Paid
+33,Sameer Bose,sameer.bose33@example.com,29,2025-07-02,3,Running Shoes,4,8623.43,34493.72,50895.57,Debit Card,Paid
+16,Ananya Bose,ananya.bose16@example.com,20,2025-07-02,17,Smartwatch,2,2647.1,5294.2,10357.1,Wallet,Paid
+16,Ananya Bose,ananya.bose16@example.com,20,2025-07-02,4,Blender,2,2531.45,5062.9,10357.1,Wallet,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,43,2025-06-28,16,Board Game,1,4333.44,4333.44,49320.84,Debit Card,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,43,2025-06-28,30,Wireless Charger,5,7409.22,37046.1,49320.84,Debit Card,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,43,2025-06-28,17,Smartwatch,3,2647.1,7941.299999999999,49320.84,Debit Card,Paid
+28,Maya Kapoor,maya.kapoor28@example.com,51,2025-06-26,14,Dumbbells,2,8643.39,17286.78,17286.78,UPI,Paid
+24,Maya Iyer,maya.iyer24@example.com,32,2025-06-22,13,Facial Cleanser,2,4144.69,8289.38,50933.47,Wallet,Paid
+24,Maya Iyer,maya.iyer24@example.com,32,2025-06-22,29,LED Bulb,3,3106.74,9320.22,50933.47,Wallet,Paid
+24,Maya Iyer,maya.iyer24@example.com,32,2025-06-22,20,Shampoo,2,343.63,687.26,50933.47,Wallet,Paid
+24,Maya Iyer,maya.iyer24@example.com,32,2025-06-22,28,Coffee Beans,1,7239.4,7239.4,50933.47,Wallet,Paid
+24,Maya Iyer,maya.iyer24@example.com,32,2025-06-22,13,Facial Cleanser,1,4144.69,4144.69,50933.47,Wallet,Paid
+24,Maya Iyer,maya.iyer24@example.com,32,2025-06-22,15,Notebook,4,2063.05,8252.2,50933.47,Wallet,Paid
+24,Maya Iyer,maya.iyer24@example.com,32,2025-06-22,16,Board Game,3,4333.44,13000.32,50933.47,Wallet,Paid
+46,Aisha Kapoor,aisha.kapoor46@example.com,19,2025-06-07,17,Smartwatch,1,2647.1,2647.1,2647.1,Credit Card,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,1,2025-06-07,29,LED Bulb,5,3106.74,15533.699999999999,19678.39,NetBanking,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,1,2025-06-07,13,Facial Cleanser,1,4144.69,4144.69,19678.39,NetBanking,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,76,2025-05-28,15,Notebook,5,2063.05,10315.25,10315.25,NetBanking,Paid
+14,Kiran Nair,kiran.nair14@example.com,45,2025-05-23,12,Ceramic Mug,3,9843.82,29531.46,53868.87,Debit Card,Paid
+14,Kiran Nair,kiran.nair14@example.com,45,2025-05-23,8,Action Figure,3,8112.47,24337.41,53868.87,Debit Card,Paid
+9,Ishaan Singh,ishaan.singh9@example.com,30,2025-05-20,21,Water Bottle,2,8516.22,17032.44,48998.27,Debit Card,Paid
+9,Ishaan Singh,ishaan.singh9@example.com,30,2025-05-20,23,Sunglasses,1,4129.19,4129.19,48998.27,Debit Card,Paid
+9,Ishaan Singh,ishaan.singh9@example.com,30,2025-05-20,25,Gaming Mouse,3,9278.88,27836.64,48998.27,Debit Card,Paid
+7,Rohan Joshi,rohan.joshi7@example.com,69,2025-05-17,9,Bluetooth Speaker,3,1148.92,3446.76,89036.54,Credit Card,Paid
+7,Rohan Joshi,rohan.joshi7@example.com,69,2025-05-17,28,Coffee Beans,2,7239.4,14478.8,89036.54,Credit Card,Paid
+7,Rohan Joshi,rohan.joshi7@example.com,69,2025-05-17,30,Wireless Charger,5,7409.22,37046.1,89036.54,Credit Card,Paid
+7,Rohan Joshi,rohan.joshi7@example.com,69,2025-05-17,21,Water Bottle,4,8516.22,34064.88,89036.54,Credit Card,Paid
+3,Sameer Verma,sameer.verma3@example.com,66,2025-05-15,25,Gaming Mouse,4,9278.88,37115.52,93229.6,NetBanking,Paid
+3,Sameer Verma,sameer.verma3@example.com,66,2025-05-15,25,Gaming Mouse,1,9278.88,9278.88,93229.6,NetBanking,Paid
+3,Sameer Verma,sameer.verma3@example.com,66,2025-05-15,6,Yoga Mat,5,9367.04,46835.200000000004,93229.6,NetBanking,Paid
+20,Ananya Patel,ananya.patel20@example.com,65,2025-05-12,16,Board Game,3,4333.44,13000.32,29249.68,UPI,Paid
+20,Ananya Patel,ananya.patel20@example.com,65,2025-05-12,20,Shampoo,4,343.63,1374.52,29249.68,UPI,Paid
+20,Ananya Patel,ananya.patel20@example.com,65,2025-05-12,22,Desk Lamp,3,4958.28,14874.84,29249.68,UPI,Paid
+3,Sameer Verma,sameer.verma3@example.com,61,2025-05-09,27,Travel Pillow,2,9954.14,19908.28,111464.14,UPI,Paid
+3,Sameer Verma,sameer.verma3@example.com,61,2025-05-09,14,Dumbbells,2,8643.39,17286.78,111464.14,UPI,Paid
+3,Sameer Verma,sameer.verma3@example.com,61,2025-05-09,13,Facial Cleanser,5,4144.69,20723.449999999997,111464.14,UPI,Paid
+3,Sameer Verma,sameer.verma3@example.com,61,2025-05-09,3,Running Shoes,4,8623.43,34493.72,111464.14,UPI,Paid
+3,Sameer Verma,sameer.verma3@example.com,61,2025-05-09,20,Shampoo,5,343.63,1718.15,111464.14,UPI,Paid
+3,Sameer Verma,sameer.verma3@example.com,61,2025-05-09,16,Board Game,4,4333.44,17333.76,111464.14,UPI,Paid
+12,Sneha Reddy,sneha.reddy12@example.com,74,2025-04-17,14,Dumbbells,4,8643.39,34573.56,59192.9,UPI,Paid
+12,Sneha Reddy,sneha.reddy12@example.com,74,2025-04-17,4,Blender,4,2531.45,10125.8,59192.9,UPI,Paid
+12,Sneha Reddy,sneha.reddy12@example.com,74,2025-04-17,7,Cookbook,3,4831.18,14493.54,59192.9,UPI,Paid
+6,Sameer Kapoor,sameer.kapoor6@example.com,14,2025-04-14,15,Notebook,5,2063.05,10315.25,11010.02,Credit Card,Paid
+6,Sameer Kapoor,sameer.kapoor6@example.com,14,2025-04-14,19,Air Fryer,1,694.77,694.77,11010.02,Credit Card,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,63,2025-04-08,8,Action Figure,2,8112.47,16224.94,25590.03,Credit Card,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,63,2025-04-08,29,LED Bulb,1,3106.74,3106.74,25590.03,Credit Card,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,63,2025-04-08,1,Wireless Headphones,1,269.47,269.47,25590.03,Credit Card,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,63,2025-04-08,26,Backpack,2,2994.44,5988.88,25590.03,Credit Card,Paid
+11,Kiran Nair,kiran.nair11@example.com,33,2025-04-04,3,Running Shoes,3,8623.43,25870.29,65245.57,NetBanking,Paid
+11,Kiran Nair,kiran.nair11@example.com,33,2025-04-04,12,Ceramic Mug,4,9843.82,39375.28,65245.57,NetBanking,Paid
+11,Kiran Nair,kiran.nair11@example.com,55,2025-04-02,5,Lipstick,2,2298.52,4597.04,34048.04,UPI,Paid
+11,Kiran Nair,kiran.nair11@example.com,55,2025-04-02,28,Coffee Beans,2,7239.4,14478.8,34048.04,UPI,Paid
+11,Kiran Nair,kiran.nair11@example.com,55,2025-04-02,26,Backpack,5,2994.44,14972.2,34048.04,UPI,Paid
+1,Arjun Sharma,arjun.sharma1@example.com,25,2025-03-25,11,T-shirt,3,7343.94,22031.82,88505.58,Wallet,Paid
+1,Arjun Sharma,arjun.sharma1@example.com,25,2025-03-25,21,Water Bottle,4,8516.22,34064.88,88505.58,Wallet,Paid
+1,Arjun Sharma,arjun.sharma1@example.com,25,2025-03-25,29,LED Bulb,4,3106.74,12426.96,88505.58,Wallet,Paid
+1,Arjun Sharma,arjun.sharma1@example.com,25,2025-03-25,23,Sunglasses,3,4129.19,12387.57,88505.58,Wallet,Paid
+1,Arjun Sharma,arjun.sharma1@example.com,25,2025-03-25,4,Blender,3,2531.45,7594.349999999999,88505.58,Wallet,Paid
+20,Ananya Patel,ananya.patel20@example.com,23,2025-03-25,18,Socks Pack,5,8117.62,40588.1,66518.27,NetBanking,Paid
+20,Ananya Patel,ananya.patel20@example.com,23,2025-03-25,14,Dumbbells,3,8643.39,25930.17,66518.27,NetBanking,Paid
+38,Pooja Nair,pooja.nair38@example.com,3,2025-03-15,24,Jeans,5,3912.94,19564.7,44356.1,Credit Card,Paid
+38,Pooja Nair,pooja.nair38@example.com,3,2025-03-15,22,Desk Lamp,5,4958.28,24791.399999999998,44356.1,Credit Card,Paid
+33,Sameer Bose,sameer.bose33@example.com,48,2025-03-09,12,Ceramic Mug,1,9843.82,9843.82,9843.82,NetBanking,Paid
+37,Arjun Bose,arjun.bose37@example.com,16,2025-02-20,11,T-shirt,3,7343.94,22031.82,135839.69,UPI,Paid
+37,Arjun Bose,arjun.bose37@example.com,16,2025-02-20,3,Running Shoes,4,8623.43,34493.72,135839.69,UPI,Paid
+37,Arjun Bose,arjun.bose37@example.com,16,2025-02-20,3,Running Shoes,5,8623.43,43117.15,135839.69,UPI,Paid
+37,Arjun Bose,arjun.bose37@example.com,16,2025-02-20,28,Coffee Beans,5,7239.4,36197.0,135839.69,UPI,Paid
+42,Vivaan Singh,vivaan.singh42@example.com,36,2025-02-17,4,Blender,1,2531.45,2531.45,96990.42,NetBanking,Paid
+42,Vivaan Singh,vivaan.singh42@example.com,36,2025-02-17,10,Laptop Sleeve,3,4350.07,13050.21,96990.42,NetBanking,Paid
+42,Vivaan Singh,vivaan.singh42@example.com,36,2025-02-17,14,Dumbbells,4,8643.39,34573.56,96990.42,NetBanking,Paid
+42,Vivaan Singh,vivaan.singh42@example.com,36,2025-02-17,6,Yoga Mat,5,9367.04,46835.200000000004,96990.42,NetBanking,Paid
+33,Sameer Bose,sameer.bose33@example.com,4,2025-02-16,10,Laptop Sleeve,2,4350.07,8700.14,112116.45,Wallet,Paid
+33,Sameer Bose,sameer.bose33@example.com,4,2025-02-16,18,Socks Pack,1,8117.62,8117.62,112116.45,Wallet,Paid
+33,Sameer Bose,sameer.bose33@example.com,4,2025-02-16,7,Cookbook,4,4831.18,19324.72,112116.45,Wallet,Paid
+33,Sameer Bose,sameer.bose33@example.com,4,2025-02-16,14,Dumbbells,1,8643.39,8643.39,112116.45,Wallet,Paid
+33,Sameer Bose,sameer.bose33@example.com,4,2025-02-16,27,Travel Pillow,3,9954.14,29862.42,112116.45,Wallet,Paid
+33,Sameer Bose,sameer.bose33@example.com,4,2025-02-16,6,Yoga Mat,4,9367.04,37468.16,112116.45,Wallet,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,60,2025-02-08,2,Smartphone Case,1,775.96,775.96,8996.6,Credit Card,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,60,2025-02-08,20,Shampoo,4,343.63,1374.52,8996.6,Credit Card,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,60,2025-02-08,17,Smartwatch,2,2647.1,5294.2,8996.6,Credit Card,Paid
+10,Aditya Kapoor,aditya.kapoor10@example.com,60,2025-02-08,2,Smartphone Case,2,775.96,1551.92,8996.6,Credit Card,Paid
+38,Pooja Nair,pooja.nair38@example.com,62,2025-02-05,9,Bluetooth Speaker,1,1148.92,1148.92,16800.68,NetBanking,Paid
+38,Pooja Nair,pooja.nair38@example.com,62,2025-02-05,24,Jeans,4,3912.94,15651.76,16800.68,NetBanking,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,42,2025-02-04,16,Board Game,4,4333.44,17333.76,39326.35,UPI,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,42,2025-02-04,19,Air Fryer,3,694.77,2084.31,39326.35,UPI,Paid
+48,Kiran Kumar,kiran.kumar48@example.com,42,2025-02-04,27,Travel Pillow,2,9954.14,19908.28,39326.35,UPI,Paid
+28,Maya Kapoor,maya.kapoor28@example.com,57,2025-01-31,4,Blender,4,2531.45,10125.8,67906.9,NetBanking,Paid
+28,Maya Kapoor,maya.kapoor28@example.com,57,2025-01-31,8,Action Figure,5,8112.47,40562.35,67906.9,NetBanking,Paid
+28,Maya Kapoor,maya.kapoor28@example.com,57,2025-01-31,7,Cookbook,1,4831.18,4831.18,67906.9,NetBanking,Paid
+28,Maya Kapoor,maya.kapoor28@example.com,57,2025-01-31,23,Sunglasses,3,4129.19,12387.57,67906.9,NetBanking,Paid
+40,Aarav Nair,aarav.nair40@example.com,26,2025-01-30,5,Lipstick,4,2298.52,9194.08,9194.08,Debit Card,Paid
+43,Aditya Verma,aditya.verma43@example.com,15,2025-01-20,7,Cookbook,5,4831.18,24155.9,28300.59,Debit Card,Paid
+43,Aditya Verma,aditya.verma43@example.com,15,2025-01-20,13,Facial Cleanser,1,4144.69,4144.69,28300.59,Debit Card,Paid
+38,Pooja Nair,pooja.nair38@example.com,12,2025-01-14,11,T-shirt,3,7343.94,22031.82,22031.82,UPI,Paid
+19,Aditya Nair,aditya.nair19@example.com,44,2025-01-09,20,Shampoo,3,343.63,1030.8899999999999,1030.89,NetBanking,Paid
+20,Ananya Patel,ananya.patel20@example.com,35,2025-01-05,3,Running Shoes,3,8623.43,25870.29,72658.67,UPI,Paid
+20,Ananya Patel,ananya.patel20@example.com,35,2025-01-05,6,Yoga Mat,4,9367.04,37468.16,72658.67,UPI,Paid
+20,Ananya Patel,ananya.patel20@example.com,35,2025-01-05,29,LED Bulb,3,3106.74,9320.22,72658.67,UPI,Paid
+27,Rohan Khan,rohan.khan27@example.com,71,2025-01-01,17,Smartwatch,2,2647.1,5294.2,29221.87,Credit Card,Paid
+27,Rohan Khan,rohan.khan27@example.com,71,2025-01-01,15,Notebook,1,2063.05,2063.05,29221.87,Credit Card,Paid
+27,Rohan Khan,rohan.khan27@example.com,71,2025-01-01,4,Blender,4,2531.45,10125.8,29221.87,Credit Card,Paid
+27,Rohan Khan,rohan.khan27@example.com,71,2025-01-01,24,Jeans,3,3912.94,11738.82,29221.87,Credit Card,Paid
+6,Sameer Kapoor,sameer.kapoor6@example.com,50,2024-12-25,18,Socks Pack,5,8117.62,40588.1,103244.72,Credit Card,Paid
+6,Sameer Kapoor,sameer.kapoor6@example.com,50,2024-12-25,16,Board Game,2,4333.44,8666.88,103244.72,Credit Card,Paid
+6,Sameer Kapoor,sameer.kapoor6@example.com,50,2024-12-25,30,Wireless Charger,4,7409.22,29636.88,103244.72,Credit Card,Paid
+6,Sameer Kapoor,sameer.kapoor6@example.com,50,2024-12-25,18,Socks Pack,3,8117.62,24352.86,103244.72,Credit Card,Paid
+43,Aditya Verma,aditya.verma43@example.com,22,2024-12-19,20,Shampoo,5,343.63,1718.15,1718.15,UPI,Paid
+16,Ananya Bose,ananya.bose16@example.com,68,2024-12-08,8,Action Figure,5,8112.47,40562.35,115234.19,Debit Card,Paid
+16,Ananya Bose,ananya.bose16@example.com,68,2024-12-08,25,Gaming Mouse,3,9278.88,27836.64,115234.19,Debit Card,Paid
+16,Ananya Bose,ananya.bose16@example.com,68,2024-12-08,6,Yoga Mat,5,9367.04,46835.200000000004,115234.19,Debit Card,Paid
+1,Arjun Sharma,arjun.sharma1@example.com,37,2024-12-08,28,Coffee Beans,2,7239.4,14478.8,18607.99,Wallet,Pending
+1,Arjun Sharma,arjun.sharma1@example.com,37,2024-12-08,23,Sunglasses,1,4129.19,4129.19,18607.99,Wallet,Pending
+27,Rohan Khan,rohan.khan27@example.com,77,2024-12-07,9,Bluetooth Speaker,4,1148.92,4595.68,29983.57,Debit Card,Paid
+27,Rohan Khan,rohan.khan27@example.com,77,2024-12-07,16,Board Game,3,4333.44,13000.32,29983.57,Debit Card,Paid
+27,Rohan Khan,rohan.khan27@example.com,77,2024-12-07,23,Sunglasses,3,4129.19,12387.57,29983.57,Debit Card,Paid
+14,Kiran Nair,kiran.nair14@example.com,18,2024-12-07,2,Smartphone Case,4,775.96,3103.84,3103.84,Wallet,Paid
+14,Kiran Nair,kiran.nair14@example.com,67,2024-11-30,9,Bluetooth Speaker,4,1148.92,4595.68,37293.84,Wallet,Paid
+14,Kiran Nair,kiran.nair14@example.com,67,2024-11-30,6,Yoga Mat,3,9367.04,28101.120000000003,37293.84,Wallet,Paid
+14,Kiran Nair,kiran.nair14@example.com,67,2024-11-30,5,Lipstick,2,2298.52,4597.04,37293.84,Wallet,Paid
+14,Kiran Nair,kiran.nair14@example.com,46,2024-11-28,6,Yoga Mat,3,9367.04,28101.120000000003,40535.19,NetBanking,Paid
+14,Kiran Nair,kiran.nair14@example.com,46,2024-11-28,13,Facial Cleanser,3,4144.69,12434.07,40535.19,NetBanking,Paid
+5,Aisha Sharma,aisha.sharma5@example.com,59,2024-11-26,14,Dumbbells,2,8643.39,17286.78,30287.1,Wallet,Paid
+5,Aisha Sharma,aisha.sharma5@example.com,59,2024-11-26,16,Board Game,3,4333.44,13000.32,30287.1,Wallet,Paid
+35,Priya Kapoor,priya.kapoor35@example.com,34,2024-11-19,28,Coffee Beans,2,7239.4,14478.8,14478.8,UPI,Paid
+36,Rohan Reddy,rohan.reddy36@example.com,56,2024-11-18,15,Notebook,5,2063.05,10315.25,55074.21,Credit Card,Paid
+36,Rohan Reddy,rohan.reddy36@example.com,56,2024-11-18,16,Board Game,3,4333.44,13000.32,55074.21,Credit Card,Paid
+36,Rohan Reddy,rohan.reddy36@example.com,56,2024-11-18,8,Action Figure,2,8112.47,16224.94,55074.21,Credit Card,Paid
+36,Rohan Reddy,rohan.reddy36@example.com,56,2024-11-18,29,LED Bulb,5,3106.74,15533.699999999999,55074.21,Credit Card,Paid
